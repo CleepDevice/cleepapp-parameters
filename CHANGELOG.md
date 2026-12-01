@@ -18,6 +18,7 @@
 
 ### Fixed
 
+- Pin `pycountry-convert==0.7.2` in `postinst.json` (range with `<`/`>` breaks shell-based pip)
 - Map tiles fill the panel again when Localisation is opened from config-tabs (Leaflet `invalidateSize`)
 - Revert secured-access switch when enable/disable RPC fails
 - Accept integer latitude/longitude in `set_position` (JSON clients)
